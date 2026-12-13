@@ -1,4 +1,28 @@
-# Backend del proyecto de tripulaciones
+# Mitümi Backstage · Backend
+
+Proyecto en equipo para organizar eventos. El equipo coordinador reúne clientes, salas, ponentes y presupuestos en un mismo espacio. Los ponentes disponen de una vista propia.
+
+[Demo](https://backstage-frontend-zeta.vercel.app) · [Frontend](https://github.com/Arayaxy/backstage-frontend/tree/develop) · [Backend](https://github.com/Arayaxy/backstage-backend/tree/develop)
+
+**[Explorar la implementación en develop](https://github.com/Arayaxy/backstage-backend/tree/develop)**
+
+## Recorrido por el código
+
+Las [rutas de Express](https://github.com/Arayaxy/backstage-backend/tree/develop/src/routes) separan eventos, ponentes, salas y presupuestos. El proyecto utiliza Prisma con PostgreSQL, Firebase Admin y Cloudinary.
+
+## Desarrollo local
+
+```sh
+git clone --branch develop https://github.com/Arayaxy/backstage-backend.git
+cd backstage-backend
+pnpm install
+```
+
+Configura una base de desarrollo y las credenciales locales de los servicios externos. Genera el cliente con `pnpm db:generate` y ejecuta `pnpm dev`. Para las pruebas utiliza `pnpm test`.
+
+---
+
+## Referencia de la estructura inicial de main
 
 ## Estructura de archivos
 
